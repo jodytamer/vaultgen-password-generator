@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Password Generator</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="brand">
+      <i class="fa-solid fa-shield-halved"></i>
+      <span>VaultGen</span>
+    </div>
+    <div class="nav-pill">
+      <span class="dot"></span>
+      <span>Client-Side Encryption</span>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+    <div class="hero-header">
+      <div class="eyebrow-pill">
+        <span class="dot"></span>
+        <span>INSTANT CRYPTOGRAPHIC GENERATOR</span>
+      </div>
+      <h1>Secure Password Generator</h1>
+      <p>
+        Generate high-entropy, uncrackable passwords locally in your browser
+        with zero server storage.
+      </p>
+    </div>
+
+    <div class="password-container">
+      <div id="poda">
+        <div class="glow"></div>
+        <div class="darkBorderBg"></div>
+        <div class="darkBorderBg"></div>
+        <div class="darkBorderBg"></div>
+        <div class="white"></div>
+        <div class="border"></div>
+
+        <div id="main">
+          <input
+            type="text"
+            id="input"
+            class="input"
+            placeholder="Create a password..."
+          />
+          <div id="pink-mask"></div>
+          <div class="filterBorder"></div>
+          <div id="filter-icon">
+            <i class="fa-regular fa-copy"></i>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn">
+        <span class="shadow"></span>
+        <span class="edge"></span>
+        <span class="front text">Generate</span>
+      </button>
+    </div>
+  </main>
+
+  <div class="alert-container active">Password copied to clipboard!</div>
+
+  <script src="index.js"></script>
+</body>
+</html>
