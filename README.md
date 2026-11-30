@@ -3,6 +3,8 @@
 A sleek, client-side password generator built with HTML5, modern CSS3 animations, and vanilla JavaScript. VaultGen generates high-entropy passwords directly in your browser with zero external servers or tracking.
 
 🔗 **Live Demo:** [jodytamer.github.io/vaultgen-password-generator](https://jodytamer.github.io/vaultgen-password-generator/)
+![Uploading image.png…]()
+
 
 ---
 
